@@ -1,6 +1,6 @@
 {
- "key": "9fd27ebc",
- "stars": 32,
+ "key": "f195453e",
+ "stars": 33,
  "contributions": 2092,
  "repos": 5,
  "followers": 5,
@@ -138,7 +138,7 @@
    "url": "https://github.com/gr33nimax/HYDRA-ULTIMATE",
    "text": "Multi-Protocol Proxy & Routing Orchestrator for AWG2.0, Mieru, AnyTLS, NaiveProxy, TrustTunnel and others",
    "fork": false,
-   "stars": 32,
+   "stars": 33,
    "language": "Python",
    "topics": [
     "amneziawg2",
