@@ -1,17 +1,37 @@
 {
- "key": "8eebf405",
+ "key": "9a8f8092",
  "stars": 34,
- "contributions": 2167,
- "repos": 5,
+ "contributions": 2183,
+ "repos": 6,
  "followers": 5,
  "languages": [
   [
+   "HLSL",
+   44865460
+  ],
+  [
+   "Rust",
+   18672736
+  ],
+  [
    "Python",
-   5391505
+   5605446
+  ],
+  [
+   "TypeScript",
+   2250090
+  ],
+  [
+   "C++",
+   562394
   ],
   [
    "JavaScript",
-   19523
+   350285
+  ],
+  [
+   "CSS",
+   115328
   ]
  ],
  "days": [
@@ -101,17 +121,17 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 15,
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 16,
     "today": false
    },
    {
-    "c": 0,
+    "c": 10,
     "day": 17,
     "today": true
    },
@@ -120,10 +140,83 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 3,
   "longest": 34
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "HYDRA-ULTIMATE",
+   "url": "https://github.com/gr33nimax/HYDRA-ULTIMATE",
+   "text": "Multi-Protocol Proxy & Routing Orchestrator for AWG2.0, Mieru, AnyTLS, NaiveProxy, TrustTunnel and others",
+   "fork": false,
+   "stars": 34,
+   "language": "Python",
+   "topics": [
+    "amneziawg2",
+    "anytls",
+    "hysteria2",
+    "mieru",
+    "naiveproxy",
+    "shadowtls",
+    "singbox",
+    "snell",
+    "trusttunnel",
+    "naive"
+   ]
+  },
+  {
+   "name": "hydrabox",
+   "url": "https://github.com/gr33nimax/hydrabox",
+   "text": "Subscription-first Android client for the Hydra self-hosted VPN stack, powered by HydraCore.",
+   "fork": true,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "flutter",
+    "jwe",
+    "self-hosted",
+    "sing-box",
+    "vpn",
+    "wireguard",
+    "hydrabox"
+   ]
+  },
+  {
+   "name": "beer-r3100",
+   "url": "https://github.com/gr33nimax/beer-r3100",
+   "text": "Beer — fork of VODKA high-performance Windows D3D12 Xbox Series compatibility layer for low end CPU (Ryzen 3 3100)",
+   "fork": false,
+   "stars": 0,
+   "language": "HLSL",
+   "topics": [
+    "d3d12",
+    "pgo",
+    "rust",
+    "ryzen",
+    "xbox-series",
+    "zen2"
+   ]
+  },
+  {
+   "name": "hydracore",
+   "url": "https://github.com/gr33nimax/hydracore",
+   "text": "Maintained Android networking runtime for the Hydra self-hosted VPN stack.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": [
+    "android",
+    "go",
+    "self-hosted",
+    "sing-box",
+    "vpn",
+    "wireguard",
+    "hydracore",
+    "libbox"
+   ]
+  }
+ ],
  "all": [
   {
    "name": "HYDRA-ULTIMATE",
@@ -161,6 +254,22 @@
     "vpn",
     "wireguard",
     "hydrabox"
+   ]
+  },
+  {
+   "name": "beer-r3100",
+   "url": "https://github.com/gr33nimax/beer-r3100",
+   "text": "Beer — fork of VODKA high-performance Windows D3D12 Xbox Series compatibility layer for low end CPU (Ryzen 3 3100)",
+   "fork": false,
+   "stars": 0,
+   "language": "HLSL",
+   "topics": [
+    "d3d12",
+    "pgo",
+    "rust",
+    "ryzen",
+    "xbox-series",
+    "zen2"
    ]
   },
   {
