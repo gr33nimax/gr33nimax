@@ -1,6 +1,6 @@
 {
- "key": "dcd31593",
- "stars": 34,
+ "key": "123d6ef4",
+ "stars": 35,
  "contributions": 2183,
  "repos": 6,
  "followers": 5,
@@ -191,7 +191,7 @@
    "url": "https://github.com/gr33nimax/beer-r3100",
    "text": "Beer — fork of VODKA high-performance Windows D3D12 Xbox Series compatibility layer for low end CPU (Ryzen 3 3100)",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "HLSL",
    "topics": [
     "d3d12",
@@ -265,7 +265,7 @@
    "url": "https://github.com/gr33nimax/beer-r3100",
    "text": "Beer — fork of VODKA high-performance Windows D3D12 Xbox Series compatibility layer for low end CPU (Ryzen 3 3100)",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "HLSL",
    "topics": [
     "d3d12",
