@@ -1,8 +1,8 @@
 {
- "key": "481ba814",
+ "key": "a39fd183",
  "stars": 35,
- "contributions": 2187,
- "repos": 6,
+ "contributions": 2188,
+ "repos": 7,
  "followers": 5,
  "languages": [
   [
@@ -22,12 +22,12 @@
    3020757
   ],
   [
-   "C++",
-   563026
+   "JavaScript",
+   630816
   ],
   [
-   "JavaScript",
-   486530
+   "C++",
+   563026
   ],
   [
    "CSS",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 3,
     "day": 19,
     "today": true
    }
@@ -279,6 +279,15 @@
     "xbox-series",
     "zen2"
    ]
+  },
+  {
+   "name": "astrozet-mcp",
+   "url": "https://github.com/gr33nimax/astrozet-mcp",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "gr33nimax",
