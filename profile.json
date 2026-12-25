@@ -18,44 +18,50 @@
     "buttons"
   ],
   "hidden": [
-    "socials"
+    "socials",
+    "streak",
+    "wave"
   ],
   "hero": {
-    "greeting": "Привет, я",
+    "greeting": "Сети, прокси и self-hosted",
     "name": "gr33nimax",
-    "subtitle": "Своя инфраструктура. Свои правила.",
-    "typing": true,
+    "subtitle": "Пишу HYDRA: оркестратор на VPS, форк sing-box и Android-клиент",
+    "typing": false,
     "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "share",
-        "label": "HYDRA ecosystem"
+        "label": "sing-box"
       },
       {
-        "icon": "code",
-        "label": "Open source"
+        "icon": "brand:linux",
+        "label": "Linux / VPS"
+      },
+      {
+        "icon": "brand:android",
+        "label": "Android"
       }
     ]
   },
   "about": {
-    "title": "Что я делаю",
+    "title": "Над чем работаю",
     "items": [
       {
-        "icon": "share",
-        "label": "Развиваю HYDRA: от VPS до Android-клиента"
+        "icon": "terminal",
+        "label": "VPS из state.json: 13 транспортов, Caddy L4 по SNI, nftables и автооткат"
       },
       {
         "icon": "deployed_code",
-        "label": "Автоматизирую установку, обновления и управление сетью"
+        "label": "Форк sing-box (HydraCore) с транспортом vk_parasite поверх VK-звонков"
       },
       {
-        "icon": "code",
-        "label": "Работаю с прокси, DNS, маршрутизацией и сетевыми ядрами"
+        "icon": "brand:android",
+        "label": "HydraBox: раздельные процессы UI и :core — перезапуск не рвёт туннель"
       }
     ]
   },
   "stack": {
-    "title": "Технологии в моих проектах",
+    "title": "Стек",
     "groups": [
       {
         "title": "Сервер и сетевое ядро",
@@ -69,17 +75,25 @@
             "label": "Go"
           },
           {
+            "icon": "share",
+            "label": "sing-box"
+          },
+          {
             "icon": "brand:linux",
             "label": "Linux"
           },
           {
-            "icon": "share",
-            "label": "sing-box"
+            "icon": "language",
+            "label": "Caddy L4"
+          },
+          {
+            "icon": "terminal",
+            "label": "nftables / systemd"
           }
         ]
       },
       {
-        "title": "Android-клиент",
+        "title": "Android и сборка",
         "items": [
           {
             "icon": "brand:kotlin",
@@ -91,16 +105,7 @@
           },
           {
             "icon": "deployed_code",
-            "label": "Android / libbox"
-          }
-        ]
-      },
-      {
-        "title": "Автоматизация",
-        "items": [
-          {
-            "icon": "brand:git",
-            "label": "Git"
+            "label": "libbox (gomobile)"
           },
           {
             "icon": "brand:githubactions",
@@ -123,34 +128,34 @@
     ],
     "overrides": {
       "HYDRA-ULTIMATE": {
-        "text": "Установка, управление прокси-протоколами и маршрутизацией.",
-        "icon": "share",
+        "text": "Оркестратор VPS: 13 транспортов, Caddy L4, nftables, TUI/CLI и Telegram-бот.",
+        "icon": "terminal",
         "shape": "clover"
       },
       "hydracore": {
-        "text": "Сетевое ядро на Go для VPS и Android.",
+        "text": "Форк sing-box-extended: транспорт vk_parasite, libbox AAR и контракт подписок.",
         "icon": "deployed_code",
         "shape": "gem"
       },
       "hydrabox": {
-        "text": "Android-клиент: подписки, VPN и маршрутизация.",
+        "text": "Android-клиент на Compose: подписки, URL-test, FakeIP и отдельный процесс :core.",
         "icon": "brand:android",
         "shape": "cookie"
       }
     },
     "empty": "Описания пока нет.",
-    "fork": "Fork"
+    "fork": "Форк"
   },
   "stats": {
     "title": "Активность на GitHub",
-    "stars": "Звёзд получено",
-    "contributions": "Вкладов за год",
-    "repos": "Публичных репо",
+    "stars": "Звёзд",
+    "contributions": "За последний год",
+    "repos": "Репозиториев",
     "followers": "Подписчиков",
     "calendar": "Последние 21 день",
     "weekdays": "ВПВСЧПС",
-    "languages": "Языки в моих репозиториях",
-    "showLanguages": true
+    "languages": "Языки",
+    "showLanguages": false
   },
   "streak": {
     "title": "Серия",
@@ -167,15 +172,15 @@
   "buttons": {
     "items": [
       {
-        "icon": "brand:android",
-        "label": "Скачать HydraBox",
+        "icon": "download",
+        "label": "Релизы HydraBox",
         "url": "https://github.com/gr33nimax/hydrabox/releases",
         "style": "filled"
       },
       {
-        "icon": "book_2",
-        "label": "Документация",
-        "url": "https://github.com/gr33nimax/HYDRA-ULTIMATE#readme",
+        "icon": "terminal",
+        "label": "Установка на VPS",
+        "url": "https://github.com/gr33nimax/HYDRA-ULTIMATE#установка",
         "style": "tonal"
       }
     ]
