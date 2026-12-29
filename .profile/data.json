@@ -1,5 +1,5 @@
 {
- "key": "43d7be72",
+ "key": "f425c543",
  "stars": 35,
  "contributions": 2230,
  "repos": 7,
@@ -14,12 +14,16 @@
    47217089
   ],
   [
+   "Go",
+   9920815
+  ],
+  [
    "Python",
-   5463391
+   5464352
   ],
   [
    "TypeScript",
-   4192854
+   4640332
   ],
   [
    "C++",
@@ -28,10 +32,6 @@
   [
    "JavaScript",
    167392
-  ],
-  [
-   "CSS",
-   126703
   ]
  ],
  "days": [
@@ -194,7 +194,7 @@
    "name": "hydracore",
    "url": "https://github.com/gr33nimax/hydracore",
    "text": "Maintained Android networking runtime for the Hydra self-hosted VPN stack.",
-   "fork": true,
+   "fork": false,
    "stars": 0,
    "language": "Go",
    "topics": [
@@ -295,7 +295,7 @@
    "name": "hydracore",
    "url": "https://github.com/gr33nimax/hydracore",
    "text": "Maintained Android networking runtime for the Hydra self-hosted VPN stack.",
-   "fork": true,
+   "fork": false,
    "stars": 0,
    "language": "Go",
    "topics": [
